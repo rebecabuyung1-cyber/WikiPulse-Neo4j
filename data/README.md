@@ -1,0 +1,1 @@
+Folder sampel data aktual tersamar. Collector membuat live_<ID>.jsonl otomatis. Jangan unggah payload mentah yang mengandung identitas kontributor. Tidak ada data contoh yang diklaim aktual dalam ZIP awal.

@@ -1,0 +1,4 @@
+{"kind": "START", "at": 1796299556.2101452, "wikis": ["idwiki"], "probe": true}
+{"kind": "CONNECTED", "at": 1796299557.248053}
+{"kind": "SAMPLE_ACTUAL", "at": 1796299560.0002956, "event_id": "idwiki:85979752", "wiki": "idwiki"}
+{"kind": "SUMMARY", "at": 1796299560.0065773, "session_id": "20261203_190556_e27f3b", "mode": "LIVE", "status": "STOPPED", "started_ts": 1796299556.2083158, "received": 1, "unique_stored": 0, "duplicates": 0, "rejected": 0, "filtered": 136, "db_errors": 0, "reconnects": 0, "last_event_ts": 1796299560, "last_received_ts": 1796299559.9988294, "wikis": ["idwiki"], "probe": true, "updated_ts": 1796299560.0051212, "ended_ts": 1796299560.0050862, "duration_seconds": 3.797, "latency_n": 1, "latency_median_seconds": -0.0011706352233886719, "latency_p95_seconds": -0.0011706352233886719, "completed": false, "open_gap_seconds": null}

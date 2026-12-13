@@ -1,0 +1,5 @@
+neo4j>=5.26,<6
+requests>=2.32,<3
+python-dotenv>=1,<2
+streamlit>=1.37,<2
+pandas>=2.2,<3

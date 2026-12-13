@@ -1,0 +1,27 @@
+{
+  "session_id": "20261203_200830_aa922e",
+  "mode": "LIVE",
+  "status": "STOPPED",
+  "started_ts": 1796303310.8177216,
+  "received": 75,
+  "unique_stored": 75,
+  "duplicates": 0,
+  "rejected": 0,
+  "filtered": 67373,
+  "db_errors": 0,
+  "reconnects": 1,
+  "last_event_ts": 1796305109,
+  "last_received_ts": 1796305110.163467,
+  "wikis": [
+    "idwiki"
+  ],
+  "probe": false,
+  "updated_ts": 1796305110.8322558,
+  "ended_ts": 1796305110.8322246,
+  "duration_seconds": 1800.015,
+  "latency_n": 75,
+  "latency_median_seconds": 0.8241782188415527,
+  "latency_p95_seconds": 8.654888153076172,
+  "completed": true,
+  "open_gap_seconds": null
+}

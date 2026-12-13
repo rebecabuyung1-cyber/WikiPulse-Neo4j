@@ -1,0 +1,6 @@
+{"test": "DUPLICATE", "before": 1, "after": 1, "first_inserted": false, "second_inserted": false, "passed": true, "at": 1796305425.2410684}
+{"test": "INVALID", "rejected": true, "stored": 0, "passed": true, "at": 1796305425.2416737}
+{"test": "DUPLICATE", "before": 1, "after": 1, "first_inserted": false, "second_inserted": false, "passed": true, "at": 1796881759.417575}
+{"test": "INVALID", "rejected": true, "stored": 0, "passed": true, "at": 1796881759.419724}
+{"test": "DUPLICATE", "before": 1, "after": 1, "first_inserted": false, "second_inserted": false, "passed": true, "at": 1796881890.2039542}
+{"test": "INVALID", "rejected": true, "stored": 0, "passed": true, "at": 1796881890.2047284}
